@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta http-equiv="content-type" type="text/html">
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Amp Technologies - Contact us</title>
+        <link href="../css/reset.css" rel="stylesheet">
+        
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Encode+Sans+Condensed:wght@300;400;700&family=Marck+Script&family=Sora:wght@100..800&display=swap" rel="stylesheet">
+      <!-- icons - material symbols -->
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined">
+       
+        <link href="../css/base.css" rel="stylesheet">
+    </head>
+    <body>
+        <nav class="navbar" aria-label="main navigation">
+          
+          <a href="../index.html" class="logo"><img src="../images/amp.svg" alt="logo"></a>
+          
+           <input type="checkbox" id="menuToggler" class="menuToggler" aria-label="show or hide navigation menu">
+           <!-- hamburger menu -->
+           <label for="menuToggler" class="hamburger" aria-hidden="true">
+               <span></span>
+               <span></span>
+               <span></span>
+           </label>
+            <ul class="navLinks">
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li class="onPage"><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+        <header>
+            <h1><span class="material-symbols-outlined">connect_without_contact</span>Connect with us</h1>
+        </header>
+        
+        <main>
+            <!--article>h2{We'd love to connect with you}+ul.contactInfo>li*3-->
+            <article>
+                <h2>We'd love to connect with you</h2>
+                <ul class="contactInfo">
+                    <li><strong><span class="material-symbols-outlined">call</span> Phone: </strong>123-456-7890</li>
+                    <li><strong><span class="material-symbols-outlined">mail</span> Email: </strong><a href="mailto:info@amptech.com">info@amptech.com</a></li>
+                    <li><strong><span class="material-symbols-outlined">map</span> Address: </strong>123 Tree Street, San Diego, CA 92123</li>
+                </ul>
+            </article>
+            
+            <form action="#" method="post" id="generalContactForm">
+               <ul class="inputs">
+                   <li class="sideBySide">
+                       <label for="firstName">First Name (required):</label>
+                       <input type="text" id="firstName" name="first_name" required>
+                   </li>
+                   <li class="sideBySide">
+                       <label for="middleInitial">Middle Initial:</label>
+                       <input type="text" id="middleInitial" name="middle_initial">
+                   </li>
+                   <li>
+                       <label for="lastName">Last Name:</label>
+                       <input type="text" id="lastName" name="last_name">
+                   </li>
+                   <li>
+                       <label for="email">Email (required):</label>
+                       <input type="email" id="email" name="email" required>
+                   </li>
+                   <li>
+                       <label for="phone">Phone number (required):</label>
+                       <input type="tel" id="phone" name="phone" required>
+                   </li>
+                   <li>
+                       <!-- drop down select menu -->
+                    <label for="topic"></label>
+                    <select name="topic" id="topic" name="topic" required>
+                        <option value="">Select a topic (required)</option>
+                        <option value="general">General Questions</option>
+                        <option value="services">Services</option>
+                        <option value="techSupport">Technical Support</option>
+                    </select>
+                   </li>
+               </ul>
+                
+                <!-- radio button set -->
+                <fieldset>
+                	<legend>Preferred contact method (required)</legend>
+                	
+                	<div class="groupWrapper">
+                        <label for="choice">Email</label>
+                        <input type="radio" name="contact_method" value="email" required>
+
+                        <label for="choice">Phone</label>
+                        <input type="radio" name="contact_method" value="phone" required>
+
+                        <label for="choice">Snail mail</label>
+                        <input type="radio" name="contact_method" value="snailMail" required>
+                	</div>
+                </fieldset>
+                
+                <fieldset>
+                    <legend>Signup for communication</legend>
+                    
+                    <div class="groupWrapper">
+                        <label for="emailNotify">Email</label>
+                        <input type="checkbox" name="email">
+
+                        <label for="newsletterNotify">Newsletter</label>
+                        <input type="checkbox" name="newlsetter" checked>
+
+                        <label for="emailNotify">Mailer</label>
+                        <input type="checkbox" name="mailer">
+                    </div>
+                </fieldset>
+                
+                <label for="message">Your message</label>
+                <textarea name="message" id="message"></textarea>
+                
+                <ul class="buttons">
+                	<li><input type="submit" value="Send this form"></li>
+                	<li><input type="reset"></li>
+                </ul>
+               
+                
+                
+            </form>
+            
+        </main>
+        
+        <footer>
+            <p>Copyright 2026</p>
+            <p>RWD project</p>
+        </footer>
+        
+    </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
